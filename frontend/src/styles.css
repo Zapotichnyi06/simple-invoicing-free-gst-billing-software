@@ -9261,6 +9261,55 @@ a.ledger-chip:focus-visible {
   border-radius: 999px;
 }
 
+/* Between the phone layout and the full-width dialog, the invoice's six
+   actions need to wrap. Keep the menu and close controls in the pinned header
+   corner, outside that wrapping row. */
+@media (min-width: 641px) and (max-width: 1019px) {
+  .preview-header:not(.preview-header--bar) .preview-header__title,
+  .preview-header:not(.preview-header--bar) .preview-header__actions {
+    padding-right: 94px;
+  }
+
+  .preview-header:not(.preview-header--bar) .preview-header__actions {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+
+  .preview-header:not(.preview-header--bar) .preview-toolbar {
+    flex-direction: row;
+    width: auto;
+    max-width: 100%;
+  }
+
+  .preview-header:not(.preview-header--bar) > .preview-header__actions > .button--icon {
+    position: absolute;
+    top: 22px;
+    right: 22px;
+  }
+
+  .preview-header:not(.preview-header--bar) .preview-toolbar > .action-dropdown {
+    position: absolute;
+    top: 22px;
+    right: 70px;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1019px) and (pointer: coarse) {
+  .preview-header:not(.preview-header--bar) .preview-header__title,
+  .preview-header:not(.preview-header--bar) .preview-header__actions {
+    padding-right: 110px;
+  }
+
+  .preview-header:not(.preview-header--bar) .button--icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .preview-header:not(.preview-header--bar) .preview-toolbar > .action-dropdown {
+    right: 80px;
+  }
+}
+
 /* ── Copies stepper (invoice preview menu) ─────────────────────────────── */
 .copies-stepper {
   display: flex;
