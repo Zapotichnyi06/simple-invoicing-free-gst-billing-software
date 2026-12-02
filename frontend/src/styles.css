@@ -9265,6 +9265,10 @@ a.ledger-chip:focus-visible {
    actions need to wrap. Keep the menu and close controls in the pinned header
    corner, outside that wrapping row. */
 @media (min-width: 641px) and (max-width: 1019px) {
+  .preview-header:not(.preview-header--bar) .nav-panel__title {
+    overflow-wrap: anywhere;
+  }
+
   .preview-header:not(.preview-header--bar) .preview-header__title,
   .preview-header:not(.preview-header--bar) .preview-header__actions {
     padding-right: 94px;
